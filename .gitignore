@@ -5,3 +5,7 @@ qa/temp/
 *.log
 .DS_Store
 .vscode/
+qa/tmp/
+out/
+data/
+vendor/*.js
